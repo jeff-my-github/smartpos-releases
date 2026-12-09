@@ -1,23 +1,20 @@
 {
-  "version": "1.0.10",
-  "build": 11,
+  "version": "1.0.11",
+  "build": 12,
   "date": "2026-12-09",
   "notes": [
-    "Works fully offline: no account or internet needed",
-    "Set up a new store on the phone",
-    "Owner PIN reset with a key from SmartPOS",
-    "Check for updates in Settings > About"
+    "A wrong phone date no longer stops selling: Free applies until the date is fixed"
   ],
   "android": {
     "arm64": {
-      "url": "https://github.com/jeff-my-github/smartpos-releases/releases/download/v1.0.10/SmartPOS-1.0.10-arm64.apk",
-      "sha256": "ce2b24191493ae260d46f8257e78e331ca423a02d2fe01661cb39b545a3c7d05",
-      "size": 31954487
+      "url": "https://github.com/jeff-my-github/smartpos-releases/releases/download/v1.0.11/SmartPOS-1.0.11-arm64.apk",
+      "sha256": "04b4e551899b9e96c2f99cee6a17e0a1d659f540b6dcb4f0bd71aa05ddecec54",
+      "size": 31954483
     },
     "arm32": {
-      "url": "https://github.com/jeff-my-github/smartpos-releases/releases/download/v1.0.10/SmartPOS-1.0.10-arm32.apk",
-      "sha256": "f6e11f8c9b4b45a39f803d254145afa170dfdeade1ad9b37885a79a321adeb5f",
-      "size": 28741797
+      "url": "https://github.com/jeff-my-github/smartpos-releases/releases/download/v1.0.11/SmartPOS-1.0.11-arm32.apk",
+      "sha256": "d47b548ba088c1074967a69221fdb531ad1e76036752f957baf7ca35fa124140",
+      "size": 28741801
     }
   }
 }
